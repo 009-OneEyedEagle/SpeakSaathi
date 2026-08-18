@@ -1,0 +1,13 @@
+# Python virtual environment
+venv/
+__pycache__/
+*.pyc
+
+# Local secrets
+.env
+
+# User data / temp files
+*.webm
+*.wav
+*.mp3
+*.ogg
