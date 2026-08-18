@@ -2,9 +2,13 @@ import os
 import subprocess
 import tempfile
 import re
+import static_ffmpeg
 from faster_whisper import WhisperModel
 import google.generativeai as genai
 from app.config import settings
+
+# Register the bundled ffmpeg binaries on PATH (required on Render / cloud hosts)
+static_ffmpeg.add_paths()
 
 class WhisperService:
     _instance = None

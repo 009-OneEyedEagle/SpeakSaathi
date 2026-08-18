@@ -5,3 +5,4 @@ pydantic-settings
 google-generativeai
 faster-whisper
 python-dotenv
+static-ffmpeg
